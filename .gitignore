@@ -1,0 +1,14 @@
+# Keep downloads, analysis outputs and local configuration out of the repository.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/checksums.json
+!/requirements.txt
+!/run_credit.py
+!/credit/
+/credit/*
+!/credit/*.py
+!/audit/
+/audit/*
+!/audit/*.R
